@@ -14,6 +14,7 @@ lab environments or against systems I control.
 |---|-------|-------|--------|
 | 1 | [Web cache deception via path mapping](writeups/01-web-cache-deception-path-mapping.md) | Web cache deception | Lab solved |
 | 2 | [Reading cache behaviour before exploiting it](writeups/02-cache-behaviour-investigation-notes.md) | Web cache deception, investigation notes | In progress |
+| 3 | [Reproducing cache deception locally, and proving the fix](writeups/03-reproducing-cache-deception-locally.md) | Local simulator, remediation verification | Complete, tested |
 
 ## Tools
 
@@ -22,6 +23,10 @@ lab environments or against systems I control.
   authorized to test, so you can see whether a response is being stored by a
   shared cache before you draw conclusions about cache behaviour.
   Tests: [`tests/test_cache_headers.py`](tests/test_cache_headers.py).
+- [`lab/cache_deception_lab.py`](lab/cache_deception_lab.py) — a local
+  simulator of the origin/cache mismatch behind web cache deception, showing
+  the leak and verifying the `private, no-store` fix. 14 automated tests in
+  [`tests/`](tests/) cover both tools.
 
 ## Methodology
 
