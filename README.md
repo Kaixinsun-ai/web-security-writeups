@@ -16,6 +16,13 @@ lab environments or against systems I control.
 | 2 | [Reading cache behaviour before exploiting it](writeups/02-cache-behaviour-investigation-notes.md) | Web cache deception, investigation notes | In progress |
 | 3 | [Reproducing cache deception locally, and proving the fix](writeups/03-reproducing-cache-deception-locally.md) | Local simulator, remediation verification | Complete, tested |
 
+## Certifications
+
+- **Certified Network Security Fundamentals (CNSF)** — Red Team Leaders,
+  issued December 26, 2026.
+  [Certificate PDF](certifications/certified_certificate.pdf) ·
+  [Verify](https://courses.redteamleaders.com/exam-completion/f994b2e512453c0d)
+
 ## Tools
 
 - [`tools/cache_headers.py`](tools/cache_headers.py) — a small, dependency-free
