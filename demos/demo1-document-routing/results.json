@@ -1,0 +1,114 @@
+{
+  "task": "Automatic document routing into 4 categories",
+  "dataset": "20 Newsgroups (public), headers/footers/quotes removed",
+  "train_size": 2240,
+  "test_size": 1492,
+  "categories": [
+    "Technology",
+    "Sports",
+    "Medical",
+    "Politics"
+  ],
+  "baseline_majority_accuracy": 0.2661,
+  "model_accuracy": 0.866,
+  "model_macro_f1": 0.8641,
+  "per_class": {
+    "Technology": {
+      "precision": 0.9069767441860465,
+      "recall": 0.9023136246786633,
+      "f1-score": 0.904639175257732,
+      "support": 389.0
+    },
+    "Sports": {
+      "precision": 0.8407494145199064,
+      "recall": 0.9042821158690176,
+      "f1-score": 0.8713592233009708,
+      "support": 397.0
+    },
+    "Medical": {
+      "precision": 0.876010781671159,
+      "recall": 0.8207070707070707,
+      "f1-score": 0.847457627118644,
+      "support": 396.0
+    },
+    "Politics": {
+      "precision": 0.8371335504885994,
+      "recall": 0.8290322580645161,
+      "f1-score": 0.833063209076175,
+      "support": 310.0
+    },
+    "accuracy": 0.8659517426273459,
+    "macro avg": {
+      "precision": 0.8652176227164278,
+      "recall": 0.864083767329817,
+      "f1-score": 0.8641298086883805,
+      "support": 1492.0
+    },
+    "weighted avg": {
+      "precision": 0.8666240893069838,
+      "recall": 0.8659517426273459,
+      "f1-score": 0.8657352989130968,
+      "support": 1492.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      351,
+      15,
+      10,
+      13
+    ],
+    [
+      9,
+      359,
+      13,
+      16
+    ],
+    [
+      24,
+      26,
+      325,
+      21
+    ],
+    [
+      3,
+      27,
+      23,
+      257
+    ]
+  ],
+  "train_seconds": 8.8,
+  "inference_ms_per_doc": 0.37,
+  "examples": [
+    {
+      "text": "Advanced Kirlian Photography (try this at home, too)  1.  Get a camera 2.  Have your subject face you with his/her back to the sun. 3.  Take photo 4.  Observe the glow behind their silhouetted image on the photo 5.  Inv",
+      "true": "Medical",
+      "predicted": "Medical"
+    },
+    {
+      "text": "Non-steroid.  Proventil is a brand of albuterol, a bronchodilator.    Regards,",
+      "true": "Medical",
+      "predicted": "Medical"
+    },
+    {
+      "text": "[...]  And presumably this is a matter of degree; it must be common to prescribe a drug that has _some_ chance of giving _some_ benefit, but not a high probability of it, and/or not a large benefit.  Right?",
+      "true": "Medical",
+      "predicted": "Medical"
+    },
+    {
+      "text": "I agree with Nick.  What's the big deal about long games?  If you want to watch baseball, there's that much more baseball to watch.  And yes, baseball includes the space between plays as well as the plays themselves.",
+      "true": "Sports",
+      "predicted": "Sports"
+    },
+    {
+      "text": "Buy Adobe Streamline.  Problem solved.",
+      "true": "Technology",
+      "predicted": "Technology"
+    },
+    {
+      "text": "Can anyone give me information or lead me to electronic information (not books; I'm too poor...) regarding programming the standard graphics modes? 320x200x4 and 640x200x2 are easy enough, but I'm not so sure about the r",
+      "true": "Technology",
+      "predicted": "Technology"
+    }
+  ]
+}

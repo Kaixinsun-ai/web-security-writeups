@@ -1,0 +1,125 @@
+{
+  "task": "News topic classification (4 categories) via LoRA fine-tuning",
+  "base_model": "distilbert-base-uncased",
+  "method": "LoRA (peft) r=8, alpha=16, target q_lin/v_lin, classifier head trained",
+  "dataset": "20 Newsgroups (public), headers/footers/quotes removed",
+  "train_size": 2000,
+  "test_size": 500,
+  "categories": [
+    "Technology",
+    "Sports",
+    "Medical",
+    "Politics"
+  ],
+  "majority_baseline_accuracy": 0.278,
+  "before_base_model_untrained_head_accuracy": 0.266,
+  "after_lora_accuracy": 0.88,
+  "after_lora_macro_f1": 0.8771,
+  "per_class": {
+    "Technology": {
+      "precision": 0.875,
+      "recall": 0.9545454545454546,
+      "f1-score": 0.9130434782608695,
+      "support": 132.0
+    },
+    "Sports": {
+      "precision": 0.8321167883211679,
+      "recall": 0.9421487603305785,
+      "f1-score": 0.8837209302325582,
+      "support": 121.0
+    },
+    "Medical": {
+      "precision": 0.9069767441860465,
+      "recall": 0.841726618705036,
+      "f1-score": 0.8731343283582089,
+      "support": 139.0
+    },
+    "Politics": {
+      "precision": 0.9222222222222223,
+      "recall": 0.7685185185185185,
+      "f1-score": 0.8383838383838383,
+      "support": 108.0
+    },
+    "accuracy": 0.88,
+    "macro avg": {
+      "precision": 0.8840789386823591,
+      "recall": 0.8767348380248969,
+      "f1-score": 0.8770706438088687,
+      "support": 500.0
+    },
+    "weighted avg": {
+      "precision": 0.8837117976574436,
+      "recall": 0.88,
+      "f1-score": 0.8787261957516398,
+      "support": 500.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      126,
+      4,
+      2,
+      0
+    ],
+    [
+      4,
+      114,
+      1,
+      2
+    ],
+    [
+      8,
+      9,
+      117,
+      5
+    ],
+    [
+      6,
+      10,
+      9,
+      83
+    ]
+  ],
+  "total_params": 66956548,
+  "trainable_params": 741124,
+  "trainable_pct": 1.107,
+  "epochs": 1,
+  "batch_size": 16,
+  "max_len": 128,
+  "lr": 0.0002,
+  "train_seconds": 1032.8,
+  "inference_ms_per_doc": 220.48,
+  "final_train_loss": 0.2665,
+  "examples": [
+    {
+      "text": ": > From: elf@halcyon.com (Elf Sternberg)  :      Bzzzzt.  THANK you for playing, but obviously you are not reading the  :   material as it is presented.  According to the report I've got in my  :   hands, the Newsweek a",
+      "true": "Politics",
+      "predicted": "Politics"
+    },
+    {
+      "text": "And it has worked again. Pena went 3 for 3 last night against Colorado.",
+      "true": "Sports",
+      "predicted": "Sports"
+    },
+    {
+      "text": "If you have something reasoned and intelligent to say then you should post. If all you can do is rant and rave- save it.  \tTrue conservatism is cutting spending and taxes. It's a matter of debate just how succesful the",
+      "true": "Politics",
+      "predicted": "Politics"
+    },
+    {
+      "text": "Money probably has a lot to do with keeping the practice of routine  circumcision alive... It's another opporitunity to charge a few hundred extra bucks for a completely unnecessary procedure, the rationale for  which",
+      "true": "Medical",
+      "predicted": "Medical"
+    },
+    {
+      "text": "Actually, this was a school in England.  This same biology teacher also told me that the reason that stars twinkle is that the small spot of light on the retina sometimes falls between the light recepive cells. So his",
+      "true": "Medical",
+      "predicted": "Medical"
+    },
+    {
+      "text": "I noticed you post in comp.graphics and know a person with your name.  I was wondering if you used to live in Paxton Mass.  If so, I have a friend that would like to say HI.   Sorry for the inconvience if this isn't who",
+      "true": "Technology",
+      "predicted": "Technology"
+    }
+  ]
+}

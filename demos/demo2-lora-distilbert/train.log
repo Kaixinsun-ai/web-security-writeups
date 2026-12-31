@@ -1,0 +1,26 @@
+Some weights of DistilBertForSequenceClassification were not initialized from the model checkpoint at ./model and are newly initialized: ['classifier.bias', 'classifier.weight', 'pre_classifier.bias', 'pre_classifier.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+trainable params: 741,124 || all params: 67,697,672 || trainable%: 1.0948
+step 10/126 loss 1.0815 elapsed 90s
+step 20/126 loss 1.0225 elapsed 170s
+step 30/126 loss 0.6551 elapsed 251s
+step 40/126 loss 0.6558 elapsed 336s
+step 50/126 loss 0.3513 elapsed 415s
+step 60/126 loss 0.5579 elapsed 496s
+step 70/126 loss 0.2988 elapsed 577s
+step 80/126 loss 0.4296 elapsed 660s
+step 90/126 loss 0.4887 elapsed 743s
+step 100/126 loss 0.2596 elapsed 825s
+step 110/126 loss 0.3250 elapsed 907s
+step 120/126 loss 0.3328 elapsed 989s
+{
+  "majority_baseline_accuracy": 0.278,
+  "before_base_model_untrained_head_accuracy": 0.266,
+  "after_lora_accuracy": 0.88,
+  "after_lora_macro_f1": 0.8771,
+  "trainable_params": 741124,
+  "total_params": 66956548,
+  "trainable_pct": 1.107,
+  "train_seconds": 1032.8,
+  "inference_ms_per_doc": 220.48
+}
