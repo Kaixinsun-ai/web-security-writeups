@@ -72,6 +72,10 @@ python3 demos/demo2-lora-distilbert/train.py
 5. **Defensive red teaming.** LLM tests here measure and label failure modes
    so they can be fixed; test prompts are safe, non-operational probes.
 
+## Certifications
+
+- **Certified Network Security Fundamentals (CNSF)** — Red Team Leaders, issued December 31, 2026. [Certificate PDF](certifications/certified_certificate.pdf) · [Verify](https://courses.redteamleaders.com/exam-completion/afcdd77e64f1d62d)
+
 ## Contact
 
 Through this GitHub account: [@adreanbrera-cmyk](https://github.com/adreanbrera-cmyk)
